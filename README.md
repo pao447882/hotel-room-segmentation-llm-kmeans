@@ -44,18 +44,6 @@ This project develops an **automated segmentation model** that:
 
 ---
 
-## Repository Structure
-```
-hotel-room-segmentation-llm-kmeans/
-│── data/                   # Raw and cleaned datasets (JSON, CSV)
-│── notebooks/              # Jupyter Notebooks (scraping, feature engineering, clustering)
-│── src/                    # Python scripts (preprocessing, clustering, visualization)
-│── results/                # Clustering results, plots, cluster summaries
-│── README.md               # Project documentation
-```
-
----
-
 ## Tech Stack
 - **Web Scraping**: Selenium, BeautifulSoup  
 - **NLP / Feature Engineering**: OpenAI GPT-3.5, Text Embeddings  
