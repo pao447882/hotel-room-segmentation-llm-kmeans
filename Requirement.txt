@@ -1,0 +1,23 @@
+# Core
+python-dotenv
+tqdm
+pandas
+numpy
+
+# Web scraping
+selenium
+beautifulsoup4
+requests
+
+# NLP / LLM
+openai
+scikit-learn
+nltk
+
+# Visualization
+matplotlib
+seaborn
+
+# Notebook
+jupyter
+notebook
